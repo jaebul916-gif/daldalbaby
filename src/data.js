@@ -6,7 +6,7 @@ const SUPABASE_KEY = "sb_publishable_QjyTNDba9BCUz_hX_rpjlQ_GWpWiII8";
 
 /* 이번 주 핫템 갱신 날짜: 매주 일요일 상품을 바꾼 뒤 이 날짜만 고치면
    홈·/hot/ 배지, 선정 기준 문구, 사이트맵 날짜에 자동으로 반영돼요. */
-const HOT_UPDATED_AT = "2026-12-06";
+const HOT_UPDATED_AT = "2026-12-13";
 
 const COUPANG_LINKS = {
   /* ===== 시기별 육아용품 (키: 시기id-상품k) ===== */
@@ -110,7 +110,7 @@ const COUPANG_LINKS = {
   "hot-보림 사과가 쿵!": "https://link.coupang.com/a/iSttEuG9bo",  // 사과가 쿵! 보림 11,700원
   "hot-핑크퐁 사운드북 인기 동요": "https://link.coupang.com/a/iStuSlAKVU",  // 핑크퐁 사운드북 16,000원
   "hot-순성 캐리 신생아 바구니 카시트": "https://link.coupang.com/a/iStwLyTXhs",  // 순성 캐리 신생아 바구니 카시트 205,000원
-  "hot-조이 파르셀 LX 시그니처 휴대용 유모차": "https://link.coupang.com/a/iStzS00hy0",  // 조이 파르셀 LX 시그니처 휴대용 유모차 549,000원
+  "hot-조이 파르셀 LX 시그니처 휴대용 유모차": "https://link.coupang.com/a/jq5Kckqa4q",  // 조이 파르셀 LX 시그니처 휴대용 유모차, 샌드스톤 321,260원
   "hot-포그내 스텝원 아기띠": "https://link.coupang.com/a/i3PqewQTIa",  // 포그내 스텝원 아기띠, 메쉬-라이트그레이 112,400원
 };
 
@@ -309,7 +309,7 @@ const SOS = [
 const HOT = {
  "젖병·수유":[
   {b:"마더케이",n:"베이직 PPSU 젖병 트윈팩 180ml",p:32190,why:"가볍고 열탕 소독이 돼서 첫 젖병으로 가장 많이 골라요.",image:"https://thumbnail3.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/6599463253241953-919b623c-fd5b-4788-a6fd-681bb1b56b80.jpg"},
-  {b:"유팡",n:"UV 젖병소독기",p:336830,why:"소독과 건조를 한 번에 해서 밤중 수유 설거지가 줄어요.",image:"https://t5a.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2026/03/09/11/6/46e43e73-09ce-4ace-ae29-e52e6e16a8c2.png"},
+  {b:"유팡",n:"UV 젖병소독기",p:336490,why:"소독과 건조를 한 번에 해서 밤중 수유 설거지가 줄어요.",image:"https://t5a.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2026/03/09/11/6/46e43e73-09ce-4ace-ae29-e52e6e16a8c2.png"},
   {b:"보르르",n:"분유포트",p:169000,why:"물을 끓여 원하는 온도로 유지해 새벽 분유 타기가 빨라져요.",image:"https://t2c.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2026/05/07/14/1/c944260e-c053-4636-8479-91be5fceb0a9.png"}],
  "기저귀":[
   {b:"하기스",n:"네이처메이드 밴드형 기저귀 1단계",p:54450,why:"신생아 출산준비물로 꾸준히 담기는 기저귀예요.",image:"https://t3c.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2025/09/11/11/6/093f4705-a413-4f81-b52e-53b28e04abe2.png"},
@@ -317,19 +317,19 @@ const HOT = {
   {b:"베베숲",n:"오리진 유아물티슈 캡형",p:12900,why:"도톰하고 캡형이라 마르지 않아 기저귀와 함께 담아요.",image:"https://t3c.coupangcdn.com/thumbnails/remote/492x492ex/image/1025_amir_coupang_oct_80k/ca12/9b88a0325a006bc9b76a6d37ced4db41f68d8e9a785b938f18ec4e261202.jpg"}],
  "이유식":[
   {b:"베베락",n:"실리콘 흡착 식판",p:19800,why:"상에 붙어서 자기주도 이유식 때 엎을 걱정이 줄어요.",image:"https://t1c.coupangcdn.com/thumbnails/remote/492x492ex/image/rs_quotation_api/cttll4ch/15aa4366eed14b25a9d082b915bb3a1b.jpg"},
-  {b:"글라스락",n:"베이비 이유식 보관용기",p:24240,why:"유리라 전자레인지 데우기와 열탕 소독이 돼요.",image:"https://thumbnail4.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/e37c/789cfbb098a94b08c9e370e163543b8a5bf9fd2dde78c6fb3f67fe0ab50c.jpg"},
+  {b:"글라스락",n:"베이비 이유식 보관용기",p:23840,why:"유리라 전자레인지 데우기와 열탕 소독이 돼요.",image:"https://thumbnail4.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/e37c/789cfbb098a94b08c9e370e163543b8a5bf9fd2dde78c6fb3f67fe0ab50c.jpg"},
   {b:"마더케이",n:"실리콘 이유식 스푼",p:10450,why:"말랑한 실리콘이라 첫 숟가락 연습에 잇몸이 안전해요.",image:"https://t5a.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/167902163177957-2c7df953-a545-404b-b934-342452341b61.jpg"}],
  "장난감":[
-  {b:"타이니러브",n:"터미 타임 메도우 모빌",p:47440,why:"터미타임·유모차 어디서나 걸어두는 0~6개월 국민 모빌이에요.",image:"https://thumbnail2.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2021/07/06/10/2/6d494c52-b796-4cec-b18a-326db0075c8d.jpg"},
-  {b:"피셔프라이스",n:"걸음마 보조기",p:64420,why:"앉아서 놀다가 잡고 서서 밀며 걷기까지 오래 써요.",image:"https://t3a.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/f5db/e23e5cac48471bff50d912274468b07860ca967c8c12e00d36b0f72e7696.jpg"},
-  {b:"레고 듀플로",n:"브릭 박스",p:52420,why:"아기 손에 맞는 큰 블록이라 돌 이후 오래 가지고 놀아요.",image:"https://t1c.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/32375591485246-03a941ce-73b6-4a33-9941-329fb7849a83.jpg"}],
+  {b:"타이니러브",n:"터미 타임 메도우 모빌",p:47430,why:"터미타임·유모차 어디서나 걸어두는 0~6개월 국민 모빌이에요.",image:"https://thumbnail2.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2021/07/06/10/2/6d494c52-b796-4cec-b18a-326db0075c8d.jpg"},
+  {b:"피셔프라이스",n:"걸음마 보조기",p:47090,why:"앉아서 놀다가 잡고 서서 밀며 걷기까지 오래 써요.",image:"https://t3a.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/f5db/e23e5cac48471bff50d912274468b07860ca967c8c12e00d36b0f72e7696.jpg"},
+  {b:"레고 듀플로",n:"브릭 박스",p:56680,why:"아기 손에 맞는 큰 블록이라 돌 이후 오래 가지고 놀아요.",image:"https://t1c.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/32375591485246-03a941ce-73b6-4a33-9941-329fb7849a83.jpg"}],
  "책":[
   {b:"한림출판사",n:"달님 안녕",p:11700,why:"짧은 문장과 달님 표정으로 첫 그림책으로 오래 사랑받아요.",image:"https://thumbnail6.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/1201426636807999-26aa04ea-ab72-4e7e-87e0-cbf7138ed84d.jpg"},
   {b:"보림",n:"사과가 쿵!",p:11700,why:"반복되는 소리 말로 6개월부터 까르르 웃는 책이에요.",image:"https://t4c.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/e4c4/c8600ad3d932a7b0aa02b38f288fe467a3d8ce547050f264e26e96e1b2d1.jpg"},
   {b:"핑크퐁",n:"사운드북 인기 동요",p:16000,why:"버튼을 누르면 노래가 나와 혼자서도 잘 놀아요.",image:"https://t2c.coupangcdn.com/thumbnails/remote/492x492ex/image/1025_amir_coupang_oct_80k/a961/e8b9653a8863dafc5b149ad8d5b942708ae666275f84add01dbb33b2578c.jpg"}],
  "외출":[
-  {b:"순성",n:"캐리 신생아 바구니 카시트",p:205000,why:"가볍고 유모차 호환이 편해 퇴원 날부터 많이 쓰는 바구니 카시트예요.",image:"https://thumbnail2.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2026/07/31/14/5/4b4b958a-cc29-464a-bd9b-058235a1e7b3.jpg"},
-  {b:"조이",n:"파르셀 LX 시그니처 휴대용 유모차",p:549000,why:"가볍고 한 손 폴딩이 편해 두 번째 휴대용 유모차로 인기예요.",image:"https://thumbnail6.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/ff45/8c55c5d7d8b92cdaafd0b786989d20ecc8fc173ea0476e564cafec8cf5c3.png"},
+  {b:"순성",n:"캐리 신생아 바구니 카시트",p:218000,why:"가볍고 유모차 호환이 편해 퇴원 날부터 많이 쓰는 바구니 카시트예요.",image:"https://thumbnail2.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2026/07/31/14/5/4b4b958a-cc29-464a-bd9b-058235a1e7b3.jpg"},
+  {b:"조이",n:"파르셀 LX 시그니처 휴대용 유모차",p:321260,why:"가볍고 한 손 폴딩이 편해 두 번째 휴대용 유모차로 인기예요.",image:"https://thumbnail7.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2025/08/18/10/4/9d3390b4-a989-42ea-adf4-628f5b4df193.jpg"},
   {b:"포그내",n:"스텝원 아기띠",p:112400,why:"허리 벨트가 편하고 메쉬 소재라 오래 메도 덜 더워요.",image:"https://t5a.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/f2ba/14efbc7f67a69aab604c8083545e6917b4a2d544f56249e5e54c5f9fc5c9.png"}]
 };
 
